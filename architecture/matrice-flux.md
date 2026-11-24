@@ -1,5 +1,7 @@
 # Matrice des flux
 
+La liste blanche ci-dessous décrit les communications prévues entre zones. Les règles se lisent depuis l’interface de la machine qui initie la connexion.
+
 | Source | Destination | Flux autorisé |
 |---|---|---|
 | WAN | VM1 | TCP 80 et 443 via NAT |
@@ -11,3 +13,9 @@
 | Bastion VM4 | Toutes destinations | ICMP |
 
 Les flux interzones non prévus sont refusés. Le rapport documente le test web depuis l’hôte. La validation depuis le WAN reste à effectuer.
+
+[Schéma final](architecture-finale.png) · [Règles et captures pfSense](../configs/pfsense/README.md)
+
+---
+
+[Accueil du projet](../README.md)
