@@ -16,7 +16,7 @@ Depuis le bastion, la session SSH vers le serveur web aboutit, la connexion HTTP
 | VM2 · Application | 44 % | 50 % |
 | VM3 · Base de données | 44 % | 64 % |
 
-## Consulter les livrables
+## Dossier technique et soutenance
 
 | Document | Utilisation |
 |---|---|
@@ -29,6 +29,8 @@ Depuis le bastion, la session SSH vers le serveur web aboutit, la connexion HTTP
 | [Présentation](presentation/) | Emplacement réservé au PowerPoint et à son export PDF. |
 
 Les résultats proviennent de la maquette décrite dans le rapport. Les VM d’origine étant indisponibles, la procédure reconstituée et le script restent à valider sur une nouvelle installation.
+
+## Équipe du projet
 
 **Coordinateur** — Youssef BERRISSOUL  
 **Membres** — Hiba AHGROUCH, Amine EL HARRAB, Fatima Ezzahra EL HASNAOUI, Zakia ELWAFIK et Ayoub ENNAIR.
