@@ -1,5 +1,6 @@
 # Configurations de la maquette
-Les documents ci-dessous reconstituent les paramètres visibles dans le rapport final et les captures. Les machines virtuelles et leurs exports complets sont indisponibles.
+
+Les fiches techniques reconstituent les paramètres visibles dans le rapport final et les captures. Les machines virtuelles et leurs exports complets sont indisponibles.
  
 | Composant | Fichiers disponibles |
 |---|---|
@@ -8,3 +9,7 @@ Les documents ci-dessous reconstituent les paramètres visibles dans le rapport 
 | [Wazuh](wazuh/) | Inventaire du manager et des agents, preuves d’enrôlement et scores CIS |
 
 [Reconstruction et contrôles](../reproduction/PROCEDURE.md)
+
+---
+
+[Accueil du projet](../README.md)
