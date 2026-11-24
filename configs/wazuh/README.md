@@ -1,7 +1,12 @@
 # Supervision Wazuh
+
 L’[inventaire](inventaire.csv) reprend les adresses du rapport. Le manager Wazuh 4.14.8 est hébergé sur VM5 dans ADMIN. VM1, VM2 et VM3 exécutent un agent. Le rapport décrit un agent envisagé sur le bastion.
 
+## Enrôlement et vérification
+
 Pour une reconstruction, configurer le manager sur le réseau ADMIN, installer les agents sur les trois VM Debian et les enrôler avec de nouveaux identifiants. Utiliser les alias et règles documentés dans [pfSense](../pfsense/). Vérifier les services du manager avec `sudo /var/ossec/bin/wazuh-control status`, puis rechercher les trois agents dans le tableau de bord.
+
+## Éléments de preuve
 
 | Observation historique | Preuve |
 |---|---|
@@ -13,3 +18,7 @@ Pour une reconstruction, configurer le manager sur le réseau ADMIN, installer l
 ![Figure 27](../../preuves/06-wazuh-supervision/Figure_27.png)
 
 Les captures établissent l’enrôlement historique. L’export ossec.conf, les clés d’enrôlement et une démonstration d’alerte ne sont pas fournis.
+
+---
+
+[Accueil du projet](../../README.md)
