@@ -1,5 +1,7 @@
 # Isolation et durcissement d’un environnement multi-VM
 
+![pfSense · 4 zones](architecture/zones.svg) ![Debian 12](architecture/debian.svg) ![Wazuh · 3 agents](architecture/agents.svg) ![10 tests documentés](architecture/tests.svg)
+
 **ENSIASD · Module M352 · Groupe G1 · Sujet 2 · TP A · 2026–2027**
 
 Comment limiter les communications entre un serveur web, une application et une base de données tout en conservant un accès d’administration et une supervision centralisée ? La maquette du groupe répartit ces services entre quatre zones filtrées par pfSense. Un bastion assure les accès SSH et Wazuh supervise les trois serveurs Debian.
