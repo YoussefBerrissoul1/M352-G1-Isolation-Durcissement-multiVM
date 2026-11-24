@@ -1,0 +1,5 @@
+Machine,Rôle,Adresse,État documenté
+VM5,Manager,192.168.40.10,Services actifs
+VM1,Agent vm1-web,192.168.10.10,Actif
+VM2,Agent vm2-app,192.168.20.10,Actif
+VM3,Agent vm3-bdd,192.168.30.10,Actif
