@@ -1,3 +1,3 @@
 # Rapport final
 
-Le rapport du groupe G1 rassemble l’architecture, les contrôles, les dix tests T1 à T10 et les résultats CIS. L’annexe C associe les figures aux captures.
+[Lire le rapport final du groupe G1](Rapport_Final_M352_G1_Isolation_Durcissement_multiVM.pdf). Les figures 1 à 55 sont référencées dans le dossier des preuves.
