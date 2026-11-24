@@ -1,5 +1,5 @@
-# Sauvegarde
+# Preuves du groupe G1
 
-Figure 45. Sauvegarde avant application des mesures de durcissement.
+Numérotation du rapport final.
 
-[Consulter la preuve dans le rapport](../../rapport/Rapport_Final_M352_G1_Isolation_Durcissement_multiVM.pdf#page=29)
+- [Figure 44](Figure_44.png) — Instantané VirtualBox de VM4-Bastion avant durcissement. ([page 28 du rapport](../../rapport/Rapport_Final_M352_G1_Isolation_Durcissement_multiVM.pdf#page=28))
