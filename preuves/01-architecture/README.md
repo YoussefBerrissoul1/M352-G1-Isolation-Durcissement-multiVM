@@ -1,5 +1,7 @@
-# Architecture
+# Preuves du groupe G1
 
-Figures 1 et 2, page 7. La première présente la conception initiale, la seconde les quatre zones de la maquette finale.
+Numérotation du rapport final.
 
-[Consulter la preuve dans le rapport](../../rapport/Rapport_Final_M352_G1_Isolation_Durcissement_multiVM.pdf#page=7)
+- [Figure 1](Figure_01.png) — Topologie de l’environnement : pfSense au centre, zones DMZ, LAN app, LAN BDD et admin/SOC, flux autorisés, flux ([page 7 du rapport](../../rapport/Rapport_Final_M352_G1_Isolation_Durcissement_multiVM.pdf#page=7))
+
+Le fichier Fig02.png est un extrait de la version préparatoire. Les liens ci-dessus suivent la version finale.
