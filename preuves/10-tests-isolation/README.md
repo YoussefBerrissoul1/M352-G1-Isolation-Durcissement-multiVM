@@ -1,5 +1,5 @@
-# Tests d’isolation
+# Preuves du groupe G1
 
-Figure 46. Depuis le bastion, SSH aboutit, HTTP expire et ICMP vers VM3 aboutit.
+Numérotation du rapport final.
 
-[Consulter la preuve dans le rapport](../../rapport/Rapport_Final_M352_G1_Isolation_Durcissement_multiVM.pdf#page=30)
+- [Figure 45](Figure_45.png) — Tests depuis le bastion : SSH autorisé, port 80 bloqué, ICMP autorisé. ([page 29 du rapport](../../rapport/Rapport_Final_M352_G1_Isolation_Durcissement_multiVM.pdf#page=29))
