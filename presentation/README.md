@@ -38,18 +38,8 @@ Le support suit le fil du rapport : une question (« si le Web tombe, la base es
 
 Les captures des diapositives sont des recadrages des figures du dossier [`preuves/`](../preuves/), sans retouche du contenu.
 
-## Répartition de la parole
 
-Les notes de l’orateur indiquent qui parle et combien de temps, pour un total d’environ 13 minutes.
 
-| Membre | Diapositives | Temps prévu |
-|---|---|---:|
-| Membre 1 | 1, 3, 4 | ≈ 2 min 25 |
-| Membre 2 | 2, 6, 7 | ≈ 2 min 15 |
-| Membre 3 | 8, 9 | ≈ 1 min 55 |
-| Membre 4 | 10, 11 | ≈ 2 min 05 |
-| Membre 5 | 5, 12, 13 (début) | ≈ 2 min 20 |
-| Membre 6 | 13 (fin), 14 | ≈ 1 min 50 |
 
 ## Aperçu
 
