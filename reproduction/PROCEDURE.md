@@ -1,5 +1,7 @@
 # Reconstruire et vérifier la maquette M352
 
+<sub>[Accueil](../) › Reconstruire et vérifier la maquette M352</sub>
+
 **État des sources.** Les VM et les exports d’origine sont indisponibles. Les étapes suivantes sont une reconstruction documentaire. Les résultats ci-dessous proviennent du rapport final. Une nouvelle exécution reste à réaliser.
 
 ## Reconstruction de la maquette
@@ -32,4 +34,8 @@
 
 ---
 
-[Accueil du projet](../README.md)
+<div align="center">
+
+[Accueil](../) · [Architecture](../architecture/) · [Configurations](../configs/) · [Preuves](../preuves/) · **Reproduction** · [Scripts](../scripts/) · [Rapport](../rapport/) · [Soutenance](../presentation/)
+
+</div>

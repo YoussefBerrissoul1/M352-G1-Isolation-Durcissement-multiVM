@@ -1,5 +1,7 @@
 # Plan d’adressage
 
+<sub>[Accueil](../) › [Architecture](./) › Plan d’adressage</sub>
+
 Chaque interface de VM0 dessert une zone distincte. Les trois serveurs applicatifs occupent des sous-réseaux séparés. Le bastion et le manager Wazuh partagent la zone ADMIN.
 
 | Zone | Interface | Réseau | Machines |
@@ -16,4 +18,8 @@ Source : rapport G1, section 4.2.
 
 ---
 
-[Accueil du projet](../README.md)
+<div align="center">
+
+[Accueil](../) · **Architecture** · [Configurations](../configs/) · [Preuves](../preuves/) · [Reproduction](../reproduction/PROCEDURE.md) · [Scripts](../scripts/) · [Rapport](../rapport/) · [Soutenance](../presentation/)
+
+</div>

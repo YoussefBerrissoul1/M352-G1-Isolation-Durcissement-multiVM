@@ -1,5 +1,7 @@
 # Administration par le bastion
 
+<sub>[Accueil](../../) › [Preuves](../) › Administration par le bastion</sub>
+
 Suivre le chemin SSH de la zone ADMIN aux serveurs Debian.
 
 | Capture | Ce que montre la figure | Rapport |
@@ -15,4 +17,11 @@ Les références du tableau suivent la numérotation du rapport final. Les fichi
 
 ---
 
-[Accueil du projet](../../README.md)
+| [← Publication du serveur web](../03-nat-publication/) | [Index des preuves](../) | [Résolution DNS et synchronisation NTP →](../05-dns-ntp/) |
+|:---|:---:|---:|
+
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · [Configurations](../../configs/) · **Preuves** · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

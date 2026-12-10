@@ -1,5 +1,7 @@
 # Supervision des trois serveurs
 
+<sub>[Accueil](../../) › [Preuves](../) › Supervision des trois serveurs</sub>
+
 Comparer le tableau de bord avant et après enrôlement, puis vérifier les services actifs sur VM5.
 
 | Capture | Ce que montre la figure | Rapport |
@@ -14,4 +16,11 @@ Comparer le tableau de bord avant et après enrôlement, puis vérifier les serv
 
 ---
 
-[Accueil du projet](../../README.md)
+| [← Résolution DNS et synchronisation NTP](../05-dns-ntp/) | [Index des preuves](../) | [Conformité CIS initiale →](../07-cis-avant/) |
+|:---|:---:|---:|
+
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · [Configurations](../../configs/) · **Preuves** · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

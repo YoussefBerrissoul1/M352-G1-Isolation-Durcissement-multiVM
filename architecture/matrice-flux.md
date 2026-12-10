@@ -1,5 +1,7 @@
 # Matrice des flux
 
+<sub>[Accueil](../) › [Architecture](./) › Matrice des flux</sub>
+
 La liste blanche ci-dessous décrit les communications prévues entre zones. Les règles se lisent depuis l’interface de la machine qui initie la connexion.
 
 | Source | Destination | Flux autorisé |
@@ -18,4 +20,8 @@ Les flux interzones non prévus sont refusés. Le rapport documente le test web 
 
 ---
 
-[Accueil du projet](../README.md)
+<div align="center">
+
+[Accueil](../) · **Architecture** · [Configurations](../configs/) · [Preuves](../preuves/) · [Reproduction](../reproduction/PROCEDURE.md) · [Scripts](../scripts/) · [Rapport](../rapport/) · [Soutenance](../presentation/)
+
+</div>

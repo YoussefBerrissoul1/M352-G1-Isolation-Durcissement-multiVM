@@ -1,5 +1,7 @@
 # Reproduction du projet G1
 
+<sub>[Accueil](../) › [Reproduction](PROCEDURE.md) › Reproduction du projet G1</sub>
+
 [Ouvrir la procédure de reconstruction et les dix vérifications](PROCEDURE.md).
 
 ## Exemple de lecture · figure 45
@@ -10,4 +12,8 @@ Les tests T1 à T10 renvoient aux captures du rapport final. La figure 45 montre
 
 ---
 
-[Accueil du projet](../README.md)
+<div align="center">
+
+[Accueil](../) · [Architecture](../architecture/) · [Configurations](../configs/) · [Preuves](../preuves/) · **Reproduction** · [Scripts](../scripts/) · [Rapport](../rapport/) · [Soutenance](../presentation/)
+
+</div>

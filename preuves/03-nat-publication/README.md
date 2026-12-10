@@ -1,5 +1,7 @@
 # Publication du serveur web
 
+<sub>[Accueil](../../) › [Preuves](../) › Publication du serveur web</sub>
+
 Les redirections WAN configurées et la page Nginx consultée depuis l’hôte documentent deux étapes distinctes.
 
 | Capture | Ce que montre la figure | Rapport |
@@ -13,4 +15,11 @@ Les références du tableau suivent la numérotation du rapport final. Les fichi
 
 ---
 
-[Accueil du projet](../../README.md)
+| [← Segmentation et filtrage pfSense](../02-pfsense-segmentation-regles/) | [Index des preuves](../) | [Administration par le bastion →](../04-bastion-acces-ssh/) |
+|:---|:---:|---:|
+
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · [Configurations](../../configs/) · **Preuves** · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>
