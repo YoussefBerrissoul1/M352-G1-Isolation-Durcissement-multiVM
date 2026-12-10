@@ -5,7 +5,6 @@
 [![Ouvrir le PDF](https://img.shields.io/badge/Support-PDF-b30b00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Presentation_M352_G1.pdf)
 [![Télécharger le PowerPoint](https://img.shields.io/badge/Support-PowerPoint-b7472a?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)](Presentation_M352_G1.pptx)
 ![14 diapositives](https://img.shields.io/badge/Diapositives-14-1e40af?style=for-the-badge)
-![Durée](https://img.shields.io/badge/Dur%C3%A9e-%E2%89%88%2013%20min-1e40af?style=for-the-badge)
 
 [![Couverture de la présentation](couverture.png)](Presentation_M352_G1.pdf)
 
