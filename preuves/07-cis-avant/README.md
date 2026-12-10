@@ -1,5 +1,7 @@
 # Conformité CIS initiale
 
+<sub>[Accueil](../../) › [Preuves](../) › Conformité CIS initiale</sub>
+
 Ces relevés constituent le point de départ de la comparaison sur Debian 12.
 
 | Capture | Ce que montre la figure | Rapport |
@@ -11,4 +13,11 @@ Ces relevés constituent le point de départ de la comparaison sur Debian 12.
 
 ---
 
-[Accueil du projet](../../README.md)
+| [← Supervision des trois serveurs](../06-wazuh-supervision/) | [Index des preuves](../) | [Durcissement des systèmes Debian →](../08-durcissement/) |
+|:---|:---:|---:|
+
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · [Configurations](../../configs/) · **Preuves** · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

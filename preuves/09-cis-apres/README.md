@@ -1,5 +1,7 @@
 # Conformité CIS après durcissement
 
+<sub>[Accueil](../../) › [Preuves](../) › Conformité CIS après durcissement</sub>
+
 Comparer chaque relevé final à celui de la même machine avant correction.
 
 | Capture | Ce que montre la figure | Rapport |
@@ -12,4 +14,11 @@ Comparer chaque relevé final à celui de la même machine avant correction.
 
 ---
 
-[Accueil du projet](../../README.md)
+| [← Durcissement des systèmes Debian](../08-durcissement/) | [Index des preuves](../) | [Vérifications depuis le bastion →](../10-tests-isolation/) |
+|:---|:---:|---:|
+
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · [Configurations](../../configs/) · **Preuves** · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

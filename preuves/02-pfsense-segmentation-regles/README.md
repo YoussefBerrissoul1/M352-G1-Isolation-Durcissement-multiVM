@@ -1,5 +1,7 @@
 # Segmentation et filtrage pfSense
 
+<sub>[Accueil](../../) › [Preuves](../) › Segmentation et filtrage pfSense</sub>
+
 Lire les règles dans leur ordre d’application sur chaque interface source.
 
 | Capture | Ce que montre la figure | Rapport |
@@ -21,4 +23,11 @@ Les références du tableau suivent la numérotation du rapport final. Les fichi
 
 ---
 
-[Accueil du projet](../../README.md)
+| [← Topologie de la maquette](../01-architecture/) | [Index des preuves](../) | [Publication du serveur web →](../03-nat-publication/) |
+|:---|:---:|---:|
+
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · [Configurations](../../configs/) · **Preuves** · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

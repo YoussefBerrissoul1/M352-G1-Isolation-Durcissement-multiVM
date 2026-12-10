@@ -1,5 +1,7 @@
 # Instantané du bastion
 
+<sub>[Accueil](../../) › [Preuves](../) › Instantané du bastion</sub>
+
 La capture VirtualBox documente le point de retour créé pour VM4 avant durcissement.
 
 | Capture | Ce que montre la figure | Rapport |
@@ -9,4 +11,11 @@ La capture VirtualBox documente le point de retour créé pour VM4 avant durciss
 
 ---
 
-[Accueil du projet](../../README.md)
+| [← Vérifications depuis le bastion](../10-tests-isolation/) | [Index des preuves](../) | &nbsp; |
+|:---|:---:|---:|
+
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · [Configurations](../../configs/) · **Preuves** · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

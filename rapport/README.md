@@ -1,5 +1,7 @@
 # Rapport final du groupe G1
 
+<sub>[Accueil](../) › Rapport final du groupe G1</sub>
+
 [Ouvrir le rapport PDF](Rapport_Final_M352_G1_Isolation_Durcissement_multiVM.pdf)
 
 | Pour consulter | Page du PDF |
@@ -14,4 +16,8 @@
 
 ---
 
-[Accueil du projet](../README.md)
+<div align="center">
+
+[Accueil](../) · [Architecture](../architecture/) · [Configurations](../configs/) · [Preuves](../preuves/) · [Reproduction](../reproduction/PROCEDURE.md) · [Scripts](../scripts/) · **Rapport** · [Soutenance](../presentation/)
+
+</div>

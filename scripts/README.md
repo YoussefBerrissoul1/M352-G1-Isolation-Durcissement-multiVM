@@ -1,5 +1,7 @@
 # Vérifications depuis le bastion
 
+<sub>[Accueil](../) › Vérifications depuis le bastion</sub>
+
 Le groupe dispose de captures historiques. Le script [verifier-isolation.sh](verifier-isolation.sh) a été rédigé après le projet pour faciliter une nouvelle vérification. Il vise uniquement VM1 et VM3 et ne modifie aucune règle.
 
 ## Exécution sur VM4
@@ -22,4 +24,8 @@ Code de sortie 0 si les observations réseau correspondent aux attentes, 1 en ca
 
 ---
 
-[Accueil du projet](../README.md)
+<div align="center">
+
+[Accueil](../) · [Architecture](../architecture/) · [Configurations](../configs/) · [Preuves](../preuves/) · [Reproduction](../reproduction/PROCEDURE.md) · **Scripts** · [Rapport](../rapport/) · [Soutenance](../presentation/)
+
+</div>

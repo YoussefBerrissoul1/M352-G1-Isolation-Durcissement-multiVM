@@ -1,5 +1,7 @@
 # Topologie de la maquette
 
+<sub>[Accueil](../../) › [Preuves](../) › Topologie de la maquette</sub>
+
 Repérer le pare-feu, les quatre zones et les six machines avant de lire les règles.
 
 | Capture | Ce que montre la figure | Rapport |
@@ -11,4 +13,11 @@ Les références du tableau suivent la numérotation du rapport final. Les fichi
 
 ---
 
-[Accueil du projet](../../README.md)
+| &nbsp; | [Index des preuves](../) | [Segmentation et filtrage pfSense →](../02-pfsense-segmentation-regles/) |
+|:---|:---:|---:|
+
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · [Configurations](../../configs/) · **Preuves** · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

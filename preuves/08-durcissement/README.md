@@ -1,5 +1,7 @@
 # Durcissement des systèmes Debian
 
+<sub>[Accueil](../../) › [Preuves](../) › Durcissement des systèmes Debian</sub>
+
 Les captures associent les réglages de montage, SSH, sudo et auditd aux machines sur lesquelles ils ont été observés.
 
 | Capture | Ce que montre la figure | Rapport |
@@ -23,4 +25,11 @@ Les figures 52 à 55, pages 33 à 36, détaillent quatre extraits de la même ca
 
 ---
 
-[Accueil du projet](../../README.md)
+| [← Conformité CIS initiale](../07-cis-avant/) | [Index des preuves](../) | [Conformité CIS après durcissement →](../09-cis-apres/) |
+|:---|:---:|---:|
+
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · [Configurations](../../configs/) · **Preuves** · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

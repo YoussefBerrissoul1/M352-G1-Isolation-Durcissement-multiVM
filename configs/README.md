@@ -1,5 +1,7 @@
 # Configurations de la maquette
 
+<sub>[Accueil](../) › Configurations de la maquette</sub>
+
 Les fiches techniques reconstituent les paramètres visibles dans le rapport final et les captures. Les machines virtuelles et leurs exports complets sont indisponibles.
  
 | Composant | Fichiers disponibles |
@@ -12,4 +14,8 @@ Les fiches techniques reconstituent les paramètres visibles dans le rapport fin
 
 ---
 
-[Accueil du projet](../README.md)
+<div align="center">
+
+[Accueil](../) · [Architecture](../architecture/) · **Configurations** · [Preuves](../preuves/) · [Reproduction](../reproduction/PROCEDURE.md) · [Scripts](../scripts/) · [Rapport](../rapport/) · [Soutenance](../presentation/)
+
+</div>

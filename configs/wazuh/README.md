@@ -1,5 +1,7 @@
 # Supervision Wazuh
 
+<sub>[Accueil](../../) › [Configurations](../) › Supervision Wazuh</sub>
+
 L’[inventaire](inventaire.csv) reprend les adresses du rapport. Le manager Wazuh 4.14.8 est hébergé sur VM5 dans ADMIN. VM1, VM2 et VM3 exécutent un agent. Le rapport décrit un agent envisagé sur le bastion.
 
 ## Enrôlement et vérification
@@ -21,4 +23,8 @@ Les captures établissent l’enrôlement historique. L’export ossec.conf, les
 
 ---
 
-[Accueil du projet](../../README.md)
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · **Configurations** · [Preuves](../../preuves/) · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

@@ -1,5 +1,7 @@
 # Résolution DNS et synchronisation NTP
 
+<sub>[Accueil](../../) › [Preuves](../) › Résolution DNS et synchronisation NTP</sub>
+
 Le journal pfSense permet de repérer le défaut DNS initial. Les relevés des trois serveurs documentent la correction.
 
 | Capture | Ce que montre la figure | Rapport |
@@ -14,4 +16,11 @@ Les références du tableau suivent la numérotation du rapport final. Les fichi
 
 ---
 
-[Accueil du projet](../../README.md)
+| [← Administration par le bastion](../04-bastion-acces-ssh/) | [Index des preuves](../) | [Supervision des trois serveurs →](../06-wazuh-supervision/) |
+|:---|:---:|---:|
+
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · [Configurations](../../configs/) · **Preuves** · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

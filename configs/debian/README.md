@@ -1,5 +1,7 @@
 # Durcissement Debian 12
 
+<sub>[Accueil](../../) › [Configurations](../) › Durcissement Debian 12</sub>
+
 ## Contrôles par machine
 
 | Machine | Réglage documenté | Vérification |
@@ -23,4 +25,8 @@ Pour les montages, lire les options avec `findmnt -T /tmp` et `findmnt -T /dev/s
 
 ---
 
-[Accueil du projet](../../README.md)
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · **Configurations** · [Preuves](../../preuves/) · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>

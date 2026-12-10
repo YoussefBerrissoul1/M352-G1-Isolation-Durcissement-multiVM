@@ -1,5 +1,7 @@
 # Filtrage et NAT pfSense
 
+<sub>[Accueil](../../) › [Configurations](../) › Filtrage et NAT pfSense</sub>
+
 [Ouvrir la politique de flux](regles.csv). Ce tableau reconstitue la politique à partir des écrans et peut servir à ressaisir les règles dans une nouvelle maquette. Le format CSV sert à la lecture humaine.
 
 ## Reconstituer les règles
@@ -15,4 +17,8 @@
 
 ---
 
-[Accueil du projet](../../README.md)
+<div align="center">
+
+[Accueil](../../) · [Architecture](../../architecture/) · **Configurations** · [Preuves](../../preuves/) · [Reproduction](../../reproduction/PROCEDURE.md) · [Scripts](../../scripts/) · [Rapport](../../rapport/) · [Soutenance](../../presentation/)
+
+</div>
